@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Profile-Dibatech</title>
+    <link rel="icon" type="image/png" href="Assets/favicon-dibatech.jpeg">
+
+    <link rel="stylesheet" href="Css/style.css">
+    <link rel="stylesheet" href="Css/Sections/dashboard.css">
+    <link rel="stylesheet" href="Css/Sections/profile.css">
+</head>
+<body>
+   
+    <div class="dashboard-container">
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-brand">
+                <h3>DibaTech</h3>
+                <button id="sidebarToggle" class="sidebar-toggle-btn">☰</button>
+            </div>
+            <nav class="sidebar-menu">
+                <a href="dashboard.html"><span>Dashboard</span></a>
+                <a href="profile.html" class="active"><span>Profile</span></a>
+                <a href="assignments.html"><span>Assignments</span></a>
+                <a href="learning-materials.html"><span>Learning Materials</span></a>
+                <a href="announcements.html"><span>Announcements</span></a>
+                <a href="grades.html"><span>Grades</span></a>
+                <a href="pereemi.html"><span>Pereemi Space</span></a>
+                <a href="settings.html"><span>Settings</span></a>
+                <a href="#" id="logoutBtn" class="logout-link"><span>Logout</span></a>
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            <button id="sidebarOpenToggle" class="sidebar-open-btn">☰ Menu</button>
+            
+            <header class="content-header">
+                <h2>My Profile</h2>
+                <p class="subtitle">Manage your student digital identity and account data.</p>
+            </header>
+
+            <div class="profile-card">
+                <div class="profile-header-block">
+                    <div class="profile-avatar-container">
+                        <span class="profile-avatar-icon">🧑‍💻</span>
+                    </div>
+                    <div class="profile-title-text">
+                        <h3 id="displayProfileName">Loading Name...</h3>
+                        <p class="tag-badge">Active Student</p>
+                    </div>
+                </div>
+
+                <hr class="profile-divider">
+
+                <div class="profile-details-grid">
+                    <div class="detail-item">
+                        <label>Full Name</label>
+                        <p id="metaFullName" class="profile-value">Loading...</p>
+                    </div>
+                    <div class="detail-item">
+                        <label>Student ID</label>
+                        <p class="profile-value">DT-2026-089</p>
+                    </div>
+                    <div class="detail-item">
+                        <label>Email Address</label>
+                        <p id="metaEmail" class="profile-value">Loading...</p>
+                    </div>
+                    <div class="detail-item">
+                        <label>Phone Number</label>
+                        <p class="profile-value">+234 812 345 6789</p>
+                    </div>
+                    <div class="detail-item">
+                        <label>Course / Programme</label>
+                        <p class="profile-value">Full-Stack Web Development</p>
+                    </div>
+                    <div class="detail-item">
+                        <label>Date Joined</label>
+                        <p class="profile-value">June 2026</p>
+                    </div>
+                </div>
+
+                <div class="profile-actions">
+                    <button id="editProfileBtn" class="btn coming-soon-target">Edit Profile</button>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <div id="comingSoonModal" class="custom-modal">
+        <div class="custom-modal-content">
+            <span class="custom-modal-close" id="closeComingSoon">&times;</span>
+            <div class="modal-body-content">
+                <div class="modal-icon">😊🌸🌸🌸</div>
+                <h2>Coming Soon!</h2>
+                <p>We are currently working hard to bring this feature to your dashboard. Stay tuned for updates!</p>
+                <button class="btn close-modal-btn" id="closeComingSoonBtn">Close Window</button>
+            </div>
+        </div>
+    </div>
+
+
+    <script src="Js/script.js" type="module"></script>
+    <script src="js/profile.js" type="module"></script>
+
+</body>
+</html>

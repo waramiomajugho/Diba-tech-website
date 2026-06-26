@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pereemi Space - DibaTech</title>
+    <link rel="icon" type="image/png" href="Assets/favicon-dibatech.jpeg">
+    <link rel="stylesheet" href="Css/style.css">
+    <link rel="stylesheet" href="Css/Sections/dashboard.css">
+    <link rel="stylesheet" href="Css/Sections/pereemi.css">
+</head>
+<body>
+
+    <div class="dashboard-container">
+        <!-- Sidebar Navigation -->
+         <aside class="sidebar" id="sidebar">
+            <div class="sidebar-brand">
+                <h3>DibaTech</h3>
+                <button id="sidebarToggle" class="sidebar-toggle-btn">☰</button>
+            </div>
+            <nav class="sidebar-menu">
+                <a href="dashboard.html" class="active"><span>Dashboard</span></a>
+                <a href="profile.html"><span>Profile</span></a>
+                <a href="assignments.html"><span>Assignments</span></a>
+                <a href="learning-materials.html"><span>Learning Materials</span></a>
+                <a href="announcements.html"><span>Announcements</span></a>
+                <a href="grades.html"><span>Grades</span></a>
+                <a href="pereemi.html"><span>Pereemi Space</span></a>
+                <a href="settings.html"><span>Settings</span></a>
+                <a href="#" id="logoutBtn" class="logout-link"><span>Logout</span></a>
+            </nav>
+        </aside>
+
+        <main class="main-content">
+        
+             <button id="sidebarOpenToggle" class="sidebar-open-btn">☰ Menu</button>
+            <header class="content-header">
+                <h2>Pereemi Space Hub</h2>
+                <p class="subtitle">Connect with your community, explore global student media feeds, and analyze behavioral frameworks.</p>
+            </header>
+
+            <!-- Main Split Content Grid Layout -->
+            <div class="pereemi-split-grid">
+                
+                <!-- Left Column: Media Streaming & Social Interaction Feed -->
+                <div class="media-column">
+                    <!-- Embedded Media Container -->
+                    <div class="pereemi-card video-card">
+                        <h3>Community Media Highlights</h3>
+                        <div class="iframe-container">
+                            <!-- Safe Embed Video Placeholder using standard markup borders -->
+                            <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="Community Stream Frame" allowfullscreen></iframe>
+                        </div>
+                    </div>
+
+                    <!-- Social Feed Interaction Sandbox -->
+                    <div class="pereemi-card social-feed-card">
+                        <h3>Student Discussion Lounge</h3>
+                        
+                        <div class="post-input-box">
+                            <textarea id="feedInput" placeholder="Share your coding breakthroughs or project designs with the cohort..."></textarea>
+                            <button class="btn" id="postMsgBtn">Broadcast Post</button>
+                        </div>
+
+                        <div class="social-stream" id="socialStream">
+                            <!-- Static Built-in post -->
+                            <div class="feed-post">
+                                <div class="post-header">
+                                    <strong>Amara Okafor</strong>
+                                    <span class="post-time">2 hours ago</span>
+                                </div>
+                                <p class="post-body">Just finished building out the assignments table filter script logic! The CSS dropdown transitions took a bit to debug, but it flows so smoothly now. Keep grinding team! 🔥</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column: Behavioral Frame Chart & Descriptions -->
+                <div class="chart-column">
+                    <div class="pereemi-card quadrant-card">
+                        <h3>Four-Quadrant Personality Map</h3>
+                        <p class="chart-desc">A classical behavioral framework used during collaborative projects to organize balance across team environments.</p>
+                        
+                        <!-- Structured 4-Quadrant Visual Grid Box -->
+                        <div class="quadrant-grid">
+                            <div class="quad-box choleric">
+                                <h4>CHOLERIC</h4>
+                                <span>Dominant / Driven</span>
+                            </div>
+                            <div class="quad-box sanguine">
+                                <h4>SANGUINE</h4>
+                                <span>Enthusiastic / Social</span>
+                            </div>
+                            <div class="quad-box melancholy">
+                                <h4>MELANCHOLY</h4>
+                                <span>Analytical / Detailed</span>
+                            </div>
+                            <div class="quad-box phlegmatic">
+                                <h4>PHLEGMATIC</h4>
+                                <span>Peaceful / Steady</span>
+                            </div>
+                        </div>
+
+                        <!-- Info details segment accordion list -->
+                        <div class="quadrant-details">
+                            <p><strong>🔥 Choleric:</strong> Results-oriented leadership focusing on rapid execution and direct milestones.</p>
+                            <p><strong>☀️ Sanguine:</strong> High energy inspiration fueling creativity, frontend aesthetics, and cohort alignment.</p>
+                            <p><strong>📐 Melancholy:</strong> Detail-heavy technical architects managing system bugs and pristine structure files.</p>
+                            <p><strong>🍃 Phlegmatic:</strong> Stable system execution, conflict resolution, and balanced code optimization loops.</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </main>
+    </div>
+
+    <script src="js/script.js" type="module"></script>
+    <script src="Js/pereemi.js" type="module"></script>
+</body>
+</html>

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Dashboard - DibaTech</title>
+    <link rel="icon" type="image/png" href="Assets/favicon-dibatech.jpeg">
+    
+    <link rel="stylesheet" href="Css/style.css">
+    <link rel="stylesheet" href="Css/Sections/dashboard.css">
+</head>
+<body>
+
+    <div class="dashboard-container">
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-brand">
+                <h3>DibaTech</h3>
+                <button id="sidebarToggle" class="sidebar-toggle-btn">☰</button>
+            </div>
+            <nav class="sidebar-menu">
+                <a href="dashboard.html" class="active"><span>Dashboard</span></a>
+                <a href="profile.html"><span>Profile</span></a>
+                <a href="assignments.html"><span>Assignments</span></a>
+                <a href="learning-materials.html"><span>Learning Materials</span></a>
+                <a href="announcements.html"><span>Announcements</span></a>
+                <a href="grades.html"><span>Grades</span></a>
+                <a href="pereemi.html"><span>Pereemi Space</span></a>
+                <a href="settings.html"><span>Settings</span></a>
+                <a href="#" id="logoutBtn" class="logout-link"><span>Logout</span></a>
+            </nav>
+        </aside>
+
+        <main class="main-content">
+        
+             <button id="sidebarOpenToggle" class="sidebar-open-btn">☰ Menu</button> 
+            <header class="content-header">
+                <h2>Welcome Back, <span id="welcomeName">Student</span>!</h2>
+                <p class="subtitle">Here is an overview of your academic progress today.</p>
+            </header>
+
+            <div class="dashboard-layout-grid">
+                <div class="left-column">
+                    <div class="student-info-card">
+                        <div class="info-avatar">🎓</div>
+                        <div class="info-details">
+                            <h3 id="profileName">Success Oghoritsewarami OMAJUGHO</h3>
+                            <p><strong>Program:</strong> Full-Stack Web Development</p>
+                            <p><strong>Student ID:</strong> DT-2026-089</p>
+                        </div>
+                    </div>
+
+                    <div class="dashboard-grid">
+                        <div class="dash-card">
+                            <h3>Number of Assignments</h3>
+                            <p class="dash-number">4</p>
+                        </div>
+                        <div class="dash-card">
+                            <h3>Number of Learning Materials</h3>
+                            <p class="dash-number">18</p>
+                        </div>
+                        <div class="dash-card">
+                            <h3>Current GPA / Summary</h3>
+                            <p class="dash-number highlights">3.85 / 4.0</p>
+                        </div>
+                    </div>
+                    
+                    <div class="quick-actions-box">
+                        <h3>Quick Actions</h3>
+                        <div class="action-buttons">
+                            <a href="learning-materials.html" class="btn full-w-btn">Open Materials</a>
+                            <a href="assignments.html" class="btn btn-outline full-w-btn">View Tasks</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="right-column">
+                    <div class="dash-card widget-card">
+                        <h3>Upcoming Deadlines</h3>
+                        <ul class="widget-list">
+                            <li>⏰ <strong>JavaScript Loops Task</strong> <br><small>Due June 24, 2026</small></li>
+                            <li>⏰ <strong>UI Wireframe Design Project</strong> <br><small>Due June 28, 2026</small></li>
+                        </ul>
+                    </div>
+
+                    <div class="dash-card widget-card">
+                        <h3>Recent Announcements</h3>
+                        <ul class="widget-list">
+                            <li>📢 <strong>System Maintenance:</strong> Portal features update on Saturday at midnight.</li>
+                            <li>📢 <strong>Pereemi Meetup:</strong> Tech virtual coffee chat tomorrow at 4 PM!</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="js/script.js"></script>
+    <script src="Js/dashboard.js" type="module"></script>
+</body>
+</html>

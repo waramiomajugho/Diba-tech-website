@@ -1,0 +1,312 @@
+/* --- SIDEBAR TRANSITION ENGINE --- */
+
+/* Core Layout Container */
+.dashboard-container {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* --- SIDEBAR NAVIGATION --- */
+.sidebar {
+    width: 260px;
+    background-color: var(--primary); /* Midnight Blue */
+    color: var(--bg-white);
+    padding: 30px 20px;
+    display: flex;
+    flex-direction: column;
+    flex-shrink: 0;
+}
+
+.sidebar-brand h3 {
+    font-size: 1.5rem;
+    margin-bottom: 35px;
+    text-align: center;
+    color: var(--bg-white);
+}
+
+.sidebar-menu {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.sidebar-menu a {
+    color: rgba(255, 255, 255, 0.7);
+    text-decoration: none;
+    padding: 12px 15px;
+    border-radius: 6px;
+    font-weight: 500;
+    transition: all 0.2s ease;
+}
+
+.sidebar-menu a:hover, 
+.sidebar-menu a.active {
+    color: var(--bg-white);
+    background-color: var(--accent); /* Accent Blue */
+}
+
+/* Push logout link to the bottom section */
+.sidebar-menu .logout-link {
+    margin-top: 25px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    padding-top: 15px;
+    color: #ff5252;
+}
+
+.sidebar-menu .logout-link:hover {
+    background-color: rgba(255, 82, 82, 0.1);
+    color: #ff5252;
+}
+
+
+
+/* --- MAIN CONTENT FRAME --- */
+.main-content {
+    flex-grow: 1;
+    background-color: var(--bg-light);
+    padding: 40px;
+    overflow-y: auto;
+}
+
+.content-header h2 {
+    color: var(--primary);
+    margin-bottom: 5px;
+    font-size: 1.8rem;
+}
+
+.subtitle {
+    color: var(--text-muted);
+    margin-top: 0;
+    margin-bottom: 30px;
+    font-size: 1rem;
+}
+
+/* --- THE 2-COLUMN DASHBOARD GRID --- */
+.dashboard-layout-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 30px;
+}
+
+@media (max-width: 992px) {
+    .dashboard-layout-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.left-column, .right-column {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+/* Student Info Card (Gradient banner) */
+.student-info-card {
+    background: linear-gradient(135deg, var(--primary), var(--accent));
+    color: var(--bg-white);
+    padding: 25px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.info-avatar {
+    font-size: 2.5rem;
+    background: rgba(255, 255, 255, 0.2);
+    width: 65px;
+    height: 65px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.info-details h3 {
+    margin: 0 0 5px 0;
+    font-size: 1.3rem;
+    color: var(--bg-white);
+}
+
+.info-details p {
+    margin: 3px 0;
+    opacity: 0.9;
+    font-size: 0.95rem;
+}
+
+/* Metric Counter Blocks */
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 20px;
+}
+
+.dash-card {
+    background-color: var(--bg-white);
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.03);
+    border: 1px solid var(--border-color);
+}
+
+.dash-card h3 {
+    font-size: 0.95rem;
+    color: var(--text-muted);
+    margin: 0 0 15px 0;
+    font-weight: 600;
+}
+
+.dash-number {
+    font-size: 2.2rem;
+    font-weight: 700;
+    color: var(--primary);
+    margin: 0;
+}
+
+.dash-number.highlights {
+    color: var(--accent);
+}
+
+/* Quick Actions Box */
+.quick-actions-box {
+    background-color: var(--bg-white);
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.03);
+    border: 1px solid var(--border-color);
+}
+
+.quick-actions-box h3 {
+    margin: 0 0 15px 0;
+    color: var(--primary);
+    font-size: 1.1rem;
+}
+
+.action-buttons {
+    display: flex;
+    gap: 15px;
+}
+
+.full-w-btn {
+    flex: 1;
+    text-align: center;
+    text-decoration: none;
+}
+
+.btn-outline {
+    background: transparent;
+    border: 2px solid var(--accent);
+    color: var(--accent);
+}
+
+.btn-outline:hover {
+    background: var(--accent);
+    color: var(--bg-white);
+}
+
+/* Feed Widgets (Right Column) */
+.widget-card h3 {
+    border-bottom: 2px solid var(--bg-light);
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+    color: var(--primary);
+    font-size: 1.1rem;
+}
+
+.widget-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.widget-list li {
+    padding: 12px 0;
+    border-bottom: 1px solid var(--bg-light);
+    font-size: 0.95rem;
+    color: var(--text-dark);
+    line-height: 1.5;
+}
+
+.widget-list li small {
+    color: var(--text-muted);
+}
+
+.widget-list li:last-child {
+    border-bottom: none;
+}
+
+
+
+/*  Collapsible Sidebar Engine Styles*/
+
+
+.sidebar-brand {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+.sidebar-toggle-btn {
+    background: none;
+    border: none;
+    color: #ffffff;
+    font-size: 1.5rem;
+    cursor: pointer;
+    padding: 5px;
+    border-radius: 4px;
+    transition: background-color 0.2s;
+}
+
+.sidebar-toggle-btn:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+/* Set up the transitions animation layout on the sidebar element */
+.sidebar {
+    transition: width 0.3s ease, padding 0.3s ease, opacity 0.2s ease;
+    overflow: hidden;
+}
+
+/*  Collapses the elements out of view */
+.dashboard-container.sidebar-collapsed .sidebar {
+    width: 0px !important;
+    padding: 30px 0px !important; /* Reduces width padding space to zero */
+    opacity: 0;
+    pointer-events: none; /* Stops mouse clicks on hidden menu elements */
+}
+
+
+
+
+/* Hidden by default while the main sidebar remains expanded */
+.sidebar-open-btn {
+    display: none;
+    background-color: var(--primary, #0f172a);
+    color: #ffffff;
+    border: none;
+    padding: 10px 16px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-bottom: 20px;
+    transition: background-color 0.2s ease;
+}
+
+.sidebar-open-btn:hover {
+    background-color: var(--accent, #2563eb);
+}
+
+/* Show this button ONLY when the layout state is collapsed */
+.dashboard-container.sidebar-collapsed .sidebar-open-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+
+
+
+

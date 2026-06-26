@@ -1,0 +1,192 @@
+/* css/ login.css */
+
+/* ==========================================================
+   🧱 MAIN LOGIN CONTAINER & WORKSPACE
+   ========================================================== */
+.login-container {
+    width: 100%;
+    max-width: 480px;
+    margin: 60px auto;
+    padding: 40px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(11, 19, 41, 0.05);
+    border: 1px solid #e2e8f0;
+}
+
+/* 💬 AUTHENTICATION HEADERS */
+.auth-header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.auth-header h2 {
+    font-size: 2rem;
+    color: #0b1329; /* Premium Midnight Blue Title */
+    font-weight: 800;
+    margin: 0 0 8px 0;
+    letter-spacing: -0.5px;
+}
+
+.auth-header p {
+    font-size: 0.95rem;
+    color: #64748b; /* Muted Slate Text */
+    margin: 0;
+    line-height: 1.5;
+}
+
+/* ==========================================================
+   🔒 CORE LOGIN FORM LAYOUT & INPUTS
+   ========================================================== */
+.auth-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 100%;
+}
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    text-align: left;
+}
+
+/* Spaces out label from inline secondary trigger links */
+.label-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.input-group label {
+    font-size: 0.88rem;
+    font-weight: 600;
+    color: #0b1329;
+}
+
+.auth-helper-link {
+    font-size: 0.82rem;
+    color: #2563eb; /* Corporate Accent Blue */
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.auth-helper-link:hover {
+    text-decoration: underline;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 12px 16px;
+    font-size: 0.95rem;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    background-color: #ffffff;
+    color: #0b1329;
+    outline: none;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+/* Interactive Input Focus State */
+.input-group input:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+/* ==========================================================
+   🔗 OPTIONS CHECKBOX ROW
+   ========================================================== */
+.form-options-row {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    margin-top: -2px;
+}
+
+.custom-checkbox-container {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+    user-select: none;
+}
+
+.custom-checkbox-container input {
+    width: 16px;
+    height: 16px;
+    cursor: pointer;
+    accent-color: #2563eb;
+}
+
+.checkbox-label {
+    font-size: 0.85rem;
+    color: #64748b;
+    line-height: 1.5;
+}
+
+/* ==========================================================
+   🚀 INTERACTIVE BUTTON
+   ========================================================== */
+.auth-submit-btn {
+    width: 100%;
+    padding: 14px;
+    background-color: #2563eb;
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(37, 99, 235, 0.2);
+    transition: background-color 0.2s, transform 0.1s;
+}
+
+.auth-submit-btn:hover {
+    background-color: #1d4ed8;
+}
+
+.auth-submit-btn:active {
+    transform: scale(0.98);
+}
+
+
+
+
+
+.toast-banner {
+    position: fixed;
+    top: -100px; /* Hidden above the screen by default */
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #0b1329; /* Premium Midnight Blue */
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 16px 24px;
+    border-radius: 8px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    border: 1px solid #2563eb; /* Sharp Accent Blue border trim */
+    z-index: 10000;
+    width: 90%;
+    max-width: 420px;
+    transition: top 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275); /* Snappy bounce effect */
+}
+
+/* Active Class triggered by JS entry */
+.toast-banner.show {
+    top: 24px; /* Slides down 24px from the top edge */
+}
+
+.toast-icon {
+    font-size: 1.2rem;
+}
+
+.toast-message {
+    font-size: 0.92rem;
+    font-weight: 500;
+    line-height: 1.4;
+    margin: 0;
+    text-align: left;
+}

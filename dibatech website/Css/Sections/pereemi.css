@@ -1,0 +1,230 @@
+/* css/pereemi.css */
+
+/* Core Layout Split Grid */
+.pereemi-split-grid {
+    display: grid;
+    grid-template-columns: 1.3fr 1fr;
+    gap: 30px;
+    align-items: start;
+}
+
+@media (max-width: 992px) {
+    .pereemi-split-grid { grid-template-columns: 1fr; }
+}
+
+/* Card Module Containers */
+.pereemi-card {
+    background: var(--bg-white);
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.03);
+    border: 1px solid var(--border-color);
+    margin-bottom: 25px;
+}
+
+.pereemi-card h3 {
+    margin: 0 0 20px 0;
+    color: var(--primary);
+}
+
+/* Fluid Video Aspect Ratio Container */
+.iframe-container {
+    position: relative;
+    width: 100%;
+    padding-bottom: 56.25%; /* 16:9 Aspect Ratio Rule */
+    height: 0;
+    overflow: hidden;
+    border-radius: 6px;
+    background-color: #000;
+}
+
+.iframe-container iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+/* Social System Feed Sandbox elements */
+.post-input-box {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+.post-input-box textarea {
+    width: 100%;
+    height: 80px;
+    padding: 12px;
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    background-color: var(--bg-light);
+    color: var(--text-dark);
+    font-size: 0.95rem;
+    resize: none;
+    font-family: inherit;
+}
+
+.post-input-box .btn {
+    align-self: flex-end;
+}
+
+.social-stream {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.feed-post {
+    background-color: var(--bg-light);
+    padding: 15px 20px;
+    border-radius: 6px;
+    border-left: 3px solid var(--accent);
+}
+
+.post-header {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.85rem;
+    margin-bottom: 8px;
+}
+
+.post-header strong { color: var(--primary); }
+.post-time { color: var(--text-muted); }
+
+.post-body {
+    margin: 0;
+    font-size: 0.95rem;
+    line-height: 1.5;
+    color: var(--text-dark);
+}
+
+/* --- FOUR-QUADRANT PERSONALITY GRID SYSTEM --- */
+.chart-desc {
+    font-size: 0.9rem;
+    color: var(--text-muted);
+    margin: -10px 0 25px 0;
+    line-height: 1.4;
+}
+
+.quadrant-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    gap: 10px;
+    width: 100%;
+    aspect-ratio: 1 / 1; /* Locks layout perfectly square */
+    margin-bottom: 25px;
+}
+
+.quad-box {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 15px;
+    border-radius: 6px;
+    color: var(--primary);
+    font-weight: bold;
+}
+
+.quad-box h4 { margin: 0 0 5px 0; font-size: 1.1rem; letter-spacing: 0.5px; }
+.quad-box span { font-size: 0.75rem; opacity: 0.8; font-weight: 500; }
+
+/* Palette tones for character styles mapping blocks */
+.choleric   { background-color: #ffcdd2; color: #b71c1c; } /* Fire Red accent tone */
+.sanguine   { background-color: #fff9c4; color: #f57f17; } /* Sunshine Yellow tone */
+.melancholy { background-color: #c8e6c9; color: #1b5e20; } /* Tech Deep Green tone */
+.phlegmatic { background-color: #b3e5fc; color: #0d47a1; } /* Deep Ocean Blue tone */
+
+.quadrant-details {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    font-size: 0.9rem;
+    line-height: 1.4;
+    border-top: 1px solid var(--border-color);
+    padding-top: 20px;
+}
+
+.quadrant-details p { margin: 0; color: var(--text-dark); }
+
+
+
+
+
+
+
+.sidebar-brand {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+.sidebar-toggle-btn {
+    background: none;
+    border: none;
+    color: #ffffff;
+    font-size: 1.5rem;
+    cursor: pointer;
+    padding: 5px;
+    border-radius: 4px;
+    transition: background-color 0.2s;
+}
+
+.sidebar-toggle-btn:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+/* Set up the transitions animation layout on the sidebar element */
+.sidebar {
+    transition: width 0.3s ease, padding 0.3s ease, opacity 0.2s ease;
+    overflow: hidden;
+}
+
+/*  Collapses the elements out of view */
+.dashboard-container.sidebar-collapsed .sidebar {
+    width: 0px !important;
+    padding: 30px 0px !important; /* Reduces width padding space to zero */
+    opacity: 0;
+    pointer-events: none; /* Stops mouse clicks on hidden menu elements */
+}
+
+
+
+
+/* Hidden by default while the main sidebar remains expanded */
+.sidebar-open-btn {
+    display: none;
+    background-color: var(--primary, #0f172a);
+    color: #ffffff;
+    border: none;
+    padding: 10px 16px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-bottom: 20px;
+    transition: background-color 0.2s ease;
+}
+
+.sidebar-open-btn:hover {
+    background-color: var(--accent, #2563eb);
+}
+
+/* Show this button ONLY when the layout state is collapsed */
+.dashboard-container.sidebar-collapsed .sidebar-open-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+
+
+
+

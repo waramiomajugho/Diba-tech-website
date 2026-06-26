@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Account Settings - DibaTech</title>
+    <link rel="icon" type="image/png" href="Assets/favicon-dibatech.jpeg">
+    <link rel="stylesheet" href="Css/style.css">
+    <link rel="stylesheet" href="Css/Sections/dashboard.css">
+    <link rel="stylesheet" href="Css/Sections/settings.css">
+
+   
+</head>
+<body>
+
+    <div class="dashboard-container">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-brand">
+                <h3>DibaTech</h3>
+                <button id="sidebarToggle" class="sidebar-toggle-btn">☰</button>
+            </div>
+            <nav class="sidebar-menu">
+                <a href="dashboard.html" class="active"><span>Dashboard</span></a>
+                <a href="profile.html"><span>Profile</span></a>
+                <a href="assignments.html"><span>Assignments</span></a>
+                <a href="learning-materials.html"><span>Learning Materials</span></a>
+                <a href="announcements.html"><span>Announcements</span></a>
+                <a href="grades.html"><span>Grades</span></a>
+                <a href="pereemi.html"><span>Pereemi Space</span></a>
+                <a href="settings.html"><span>Settings</span></a>
+                <a href="#" id="logoutBtn" class="logout-link"><span>Logout</span></a>
+            </nav>
+        </aside>
+
+        <main class="main-content">
+        
+             <button id="sidebarOpenToggle" class="sidebar-open-btn">☰ Menu</button>
+            <header class="content-header">
+                <h2>Account Settings</h2>
+                <p class="subtitle">Personalize your system configurations, manage security states, and customize interface displays.</p>
+            </header>
+
+            <div class="settings-container">
+                <form id="settingsForm" class="settings-form">
+                    
+                    <!-- Section A: Preferences -->
+                    <div class="settings-section">
+                        <h3>Interface Preferences</h3>
+                        <div class="setting-row">
+                            <div class="setting-info">
+                                <label for="themeToggle">Dark Mode Theme</label>
+                                <p>Invert application backgrounds to reduce eye strain during evening coding tracks.</p>
+                            </div>
+                            <div class="toggle-wrapper">
+                                <input type="checkbox" id="themeToggle" class="toggle-checkbox">
+                                <label for="themeToggle" class="toggle-switch"></label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Section B: Notifications -->
+                    <div class="settings-section">
+                        <h3>Notification Triggers</h3>
+                        <div class="setting-row">
+                            <div class="setting-info">
+                                <label>Email Alerts</label>
+                                <p>Receive immediate alerts when assignment files are reviewed or graded.</p>
+                            </div>
+                            <div class="toggle-wrapper">
+                                <input type="checkbox" id="notifyEmail" class="toggle-checkbox" checked>
+                                <label for="notifyEmail" class="toggle-switch"></label>
+                            </div>
+                        </div>
+                        <div class="setting-row">
+                            <div class="setting-info">
+                                <label>Announcements Feed Broadcasts</label>
+                                <p>Get notified about newly published campus updates and Pereemi events.</p>
+                            </div>
+                            <div class="toggle-wrapper">
+                                <input type="checkbox" id="notifyAnnounce" class="toggle-checkbox" checked>
+                                <label for="notifyAnnounce" class="toggle-switch"></label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Section C: Password Update -->
+                    <div class="settings-section">
+                        <h3>Security Credentials</h3>
+                        <div class="form-group">
+                            <label for="currentPassword">Current Password</label>
+                            <input type="password" id="currentPassword" placeholder="••••••••">
+                        </div>
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <label for="newPassword">New Password</label>
+                                <input type="password" id="newPassword" placeholder="Minimum 8 characters">
+                            </div>
+                            <div class="form-group">
+                                <label for="confirmPassword">Confirm New Password</label>
+                                <input type="password" id="confirmPassword" placeholder="Match new password">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Action Footers -->
+                    <div class="settings-actions">
+                        <button type="submit" class="btn">Save Configuration</button>
+                    </div>
+
+                </form>
+            </div>
+        </main>
+    </div>
+
+    <script src="js/script.js" type="module"></script>
+    <script src="Js/settings.js" type="module"></script>
+</body>
+</html>

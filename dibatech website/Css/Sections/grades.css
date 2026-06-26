@@ -1,0 +1,231 @@
+/* css/grades.css */
+
+/* Top Summary Row */
+.performance-overview {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    margin-bottom: 35px;
+}
+
+.perf-card {
+    background: var(--bg-white);
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.02);
+    border: 1px solid var(--border-color);
+    text-align: center;
+}
+
+.perf-card h4 {
+    margin: 0 0 10px 0;
+    color: var(--text-muted);
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.perf-value {
+    margin: 0 0 5px 0;
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: var(--primary);
+}
+
+.perf-label {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+}
+
+/* Structural Split Layout Grid */
+.grades-layout-grid {
+    display: grid;
+    grid-template-columns: 1.6fr 1fr;
+    gap: 30px;
+    align-items: start;
+}
+
+@media (max-width: 992px) {
+    .grades-layout-grid { grid-template-columns: 1fr; }
+}
+
+/* Card Section Boxes */
+.table-section, .calculator-section {
+    background: var(--bg-white);
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.03);
+    border: 1px solid var(--border-color);
+}
+
+.table-section h3, .calculator-section h3 {
+    margin: 0 0 20px 0;
+    color: var(--primary);
+}
+
+/* Data Table System styling */
+.table-responsive {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.transcript-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+    font-size: 0.95rem;
+}
+
+.transcript-table th {
+    background-color: var(--bg-light);
+    color: var(--text-dark);
+    font-weight: 600;
+    padding: 12px 15px;
+    border-bottom: 2px solid var(--border-color);
+}
+
+.transcript-table td {
+    padding: 15px;
+    border-bottom: 1px solid var(--border-color);
+    color: var(--text-dark);
+}
+
+.grade-pill {
+    padding: 4px 10px;
+    border-radius: 4px;
+    font-weight: bold;
+    font-size: 0.85rem;
+}
+.a-grade { background-color: #e8f5e9; color: #2e7d32; }
+.b-grade { background-color: #e3f2fd; color: #1565c0; }
+
+/* Interactive Calculator Styling */
+.calc-hint {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    margin: -10px 0 20px 0;
+}
+
+.calc-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.calc-row {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.calc-row label {
+    font-size: 0.85rem;
+    font-weight: 500;
+    color: var(--text-dark);
+}
+
+.gpa-select {
+    padding: 10px;
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    background-color: var(--bg-light);
+    color: var(--text-dark);
+    font-size: 0.95rem;
+    cursor: pointer;
+}
+
+.calc-result-box {
+    background-color: var(--bg-light);
+    border-left: 4px solid var(--accent);
+    padding: 15px;
+    border-radius: 6px;
+    text-align: center;
+    margin-top: 10px;
+}
+
+.result-label {
+    font-size: 0.8rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    color: var(--text-muted);
+    letter-spacing: 0.5px;
+}
+
+#gpaResult {
+    margin: 5px 0 0 0;
+    font-size: 2.2rem;
+    color: var(--accent);
+}
+
+
+
+
+.sidebar-brand {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+.sidebar-toggle-btn {
+    background: none;
+    border: none;
+    color: #ffffff;
+    font-size: 1.5rem;
+    cursor: pointer;
+    padding: 5px;
+    border-radius: 4px;
+    transition: background-color 0.2s;
+}
+
+.sidebar-toggle-btn:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+/* Set up the transitions animation layout on the sidebar element */
+.sidebar {
+    transition: width 0.3s ease, padding 0.3s ease, opacity 0.2s ease;
+    overflow: hidden;
+}
+
+/*  Collapses the elements out of view */
+.dashboard-container.sidebar-collapsed .sidebar {
+    width: 0px !important;
+    padding: 30px 0px !important; /* Reduces width padding space to zero */
+    opacity: 0;
+    pointer-events: none; /* Stops mouse clicks on hidden menu elements */
+}
+
+
+
+
+/* Hidden by default while the main sidebar remains expanded */
+.sidebar-open-btn {
+    display: none;
+    background-color: var(--primary, #0f172a);
+    color: #ffffff;
+    border: none;
+    padding: 10px 16px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-bottom: 20px;
+    transition: background-color 0.2s ease;
+}
+
+.sidebar-open-btn:hover {
+    background-color: var(--accent, #2563eb);
+}
+
+/* Show this button ONLY when the layout state is collapsed */
+.dashboard-container.sidebar-collapsed .sidebar-open-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+
+
+
+

@@ -1,0 +1,354 @@
+/*css/style.css*/
+
+
+
+
+
+/*---COLOR VARIABLES---*/
+
+:root{
+    
+    
+
+    /*Main theme color: Midnight Blue*/
+
+    --primary: #0f172a;
+    --primary-hover:#1e293b; /* slightly lighter shade for hovers */
+    --accent: #3b82f6; /* a vibrant lighter blue for energertic highlights */
+
+    /* functional colors */ 
+    
+    --bg-white: #ffffff;
+    --bg-light: #f8fafc; /* very light cool gray section backgrounds*/
+    --text-dark: #0f172a;  /* main text matches primary for contrast on white*/
+    --text-muted: #64748b; /* grayish-blue for sub-text*/
+    --border-color: #e2e8f0; 
+    
+}
+
+/* --- base styles---*/ 
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+    font-family: 'Segoe UI', system-ui, sans-serif;
+
+}
+
+
+
+body {
+  
+  margin: 0 auto;
+  background-color: var(--bg-white);
+  color: var(--text-dark);
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul{
+    list-style: none;
+}
+
+
+/* --- BUTTONS --- */
+.btn {
+    display: inline-block;
+    padding: 12px 24px;
+    background-color: var(--primary);
+    color: var(--bg-white);
+    border-radius: 6px;
+    font-weight: 600;
+    border: 2px solid transparent; /* Prevents shifting on outline hover */
+    transition: background-color 0.3s ease, border-color 0.3s ease, color 0.3s ease;
+    cursor: pointer;
+}
+
+.btn:hover {
+     background-color:  var(--primary-hover);
+     }
+
+.btn-outline {
+    background-color: transparent;
+    color: var(--primary);
+    border: 2px solid var(--primary);
+}
+
+.btn-outline:hover { 
+    background-color: var(--primary); 
+    color: var(--bg-white); 
+}
+
+/* --- NAVIGATION --- */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 5%;
+    background-color: var(--bg-white);
+    border-bottom: 1px solid var(--border-color);
+    position: sticky; /* Keep nav visible on scroll */
+    top: 0;
+    z-index: 1000;
+}
+
+.logo { 
+    font-size: 1.5rem; 
+    font-weight: bold; 
+    color: var(--primary); 
+}
+
+.nav-links a {
+    margin-left: 20px;
+    font-weight: 500;
+    transition: color 0.2s;
+}
+
+.nav-links a:not(.btn) {
+  color: var(--text-dark);
+}
+
+
+
+.nav-links a:not(.btn):hover {
+    color: var(--accent);
+}
+
+
+ /* ==========================================================
+   🌌 PREMIUM MIDNIGHT BLUE, WHITE, & BLACK FOOTER 
+   ========================================================== */
+.landing-footer {
+    width: 100%;
+    padding: 70px 20px 40px 20px;
+    background-color: #0b1329; /* Rich Midnight Blue Background */
+    text-align: center;
+    margin-top: auto;
+    border-top: 2px solid #000000; /* Solid Black Top Anchor Border */
+}
+
+/* Call to Action Header */
+.footer-cta h2 {
+    font-size: 2.2rem;
+    color: #ffffff; /* Crisp White Title */
+    font-weight: 800;
+    margin: 0;
+    letter-spacing: -0.5px;
+}
+
+/* Contrast Inverted CTA Button */
+.footer-cta-btn {
+    margin-top: 25px;
+    display: inline-block;
+    background-color: #ffffff !important; /* Stark White Button */
+    color: #0b1329 !important; /* Midnight Blue Text */
+    padding: 14px 32px;
+    border-radius: 6px;
+    font-weight: 700;
+    text-decoration: none;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+    transition: background-color 0.2s, transform 0.2s;
+}
+
+.footer-cta-btn:hover {
+    background-color: #f8fafc !important; /* Slightly muted white on hover */
+    transform: translateY(-2px);
+}
+
+/* Sleek Black Divider Line */
+.footer-divider-line {
+    border: 0;
+    height: 1px;
+    background-color: #000000; /* Solid Black Divider */
+    max-width: 1100px;
+    margin: 40px auto 30px auto;
+}
+
+/* Lower Compliance Row */
+.footer-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    font-size: 0.9rem;
+    color: #94a3b8; /* Clean Slate Gray for secondary text */
+}
+
+.footer-links {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+/* Interactive Compliance Links */
+.footer-link {
+    color: #ffffff; /* Crisp White Links */
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.2s ease;
+}
+
+.footer-link:hover {
+    color: #94a3b8; /* Fades to slate gray on hover */
+    text-decoration: underline;
+}
+
+.footer-link-divider {
+    color: #000000; /* Black dividers for the legal links */
+    font-size: 0.85rem;
+    font-weight: bold;
+}
+
+/* Desktop Wide Dynamic Layout */
+@media (min-width: 768px) {
+    .footer-container {
+        flex-direction: row;
+        justify-content: space-between;
+        max-width: 1100px;
+        margin: 0 auto;
+    }
+}
+
+    
+
+ 
+
+
+ /* Dark Theme */
+body.dark-theme {
+    background-color: #121212 !important;
+    background: #121212 !important;
+    color: #ffffff !important;
+}
+
+/* Force dark backgrounds on main views, sidebars, and card elements */
+body.dark-theme .main-content,
+body.dark-theme .sidebar,
+body.dark-theme .dashboard-card,
+body.dark-theme .info-card,
+body.dark-theme .settings-section,
+body.dark-theme .assignment-card,
+body.dark-theme .material-card,
+body.dark-theme .announcement-box,
+body.dark-theme .table-section,
+body.dark-theme .calculator-section,
+body.dark-theme .pereemi-card,
+body.dark-theme .controls-bar,
+body.dark-theme .materials-controls {
+    background-color: #1e1e1e !important;
+    background: #1e1e1e !important;
+    border-color: #333333 !important;
+    color: #e0e0e0 !important;
+}
+
+/* Force crisp text visibility across headings, labels, and lists */
+body.dark-theme h1, 
+body.dark-theme h2, 
+body.dark-theme h3, 
+body.dark-theme h4,
+body.dark-theme strong,
+body.dark-theme label,
+body.dark-theme .sidebar-menu a {
+    color: #ffffff !important;
+}
+
+/* Soften muted descriptions and time layouts */
+body.dark-theme p,
+body.dark-theme .subtitle,
+body.dark-theme .text-muted,
+body.dark-theme .file-meta,
+body.dark-theme .announcement-date {
+    color: #a0a0a0 !important;
+}
+
+/* Form field inputs and text boxes */
+body.dark-theme input,
+body.dark-theme textarea,
+body.dark-theme select {
+    background-color: #2d2d2d !important;
+    border-color: #444444 !important;
+    color: #ffffff !important;
+}
+
+
+
+/* Media queries */
+
+/* --- TABLET LAYOUT ENGINE (Breaks at 992px wide) --- */
+@media (max-width: 992px) {
+    /* Un-split dual column grids across Grades, Pereemi, and Profile pages */
+    .grades-layout-grid,
+    .pereemi-split-grid,
+    .profile-layout-grid,
+    .dashboard-grid {
+        grid-template-columns: 1fr !important;
+        gap: 20px !important;
+    }
+}
+
+/* --- MOBILE LAYOUT ENGINE (Breaks at 768px wide) --- */
+@media (max-width: 768px) {
+    /* 1. Force the layout stack from side-by-side to vertical columns */
+    .dashboard-container {
+        display: flex !important;
+        flex-direction: column !important;
+    }
+
+    /* 2. Reposition Sidebar into a top menu bar */
+    .sidebar {
+        width: 100% !important;
+        height: auto !important;
+        position: relative !important;
+        padding: 15px 20px !important;
+    }
+
+    /* Stack links horizontally or wrapped cleanly instead of a long vertical column */
+    .sidebar-menu {
+        display: flex !important;
+        flex-direction: row !important;
+        flex-wrap: wrap !important;
+        gap: 8px !important;
+        margin-top: 10px !important;
+    }
+
+    .sidebar-menu a {
+        padding: 6px 12px !important;
+        font-size: 0.85rem !important;
+        border-radius: 4px !important;
+    }
+
+    /* 3. Give Main Content full display width breathing room */
+    .main-content {
+        margin-left: 0 !important;
+        padding: 15px !important;
+        width: 100% !important;
+    }
+
+    /* 4. Shrink heavy headings down to avoid line-wrapping clipping */
+    .content-header h2 {
+        font-size: 1.5rem !important;
+    }
+    
+    /* 5. Force form split rows into clean single inputs */
+    .form-grid, 
+    .calc-row,
+    .materials-controls {
+        flex-direction: column !important;
+        align-items: stretch !important;
+        grid-template-columns: 1fr !important;
+        gap: 12px !important;
+    }
+
+    /* 6. Fix data tables so they roll left-to-right rather than squeezing text */
+    .table-responsive {
+        display: block !important;
+        width: 100% !important;
+        overflow-x: auto !important;
+        -webkit-overflow-scrolling: touch;
+    }
+}

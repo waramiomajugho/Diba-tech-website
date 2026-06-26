@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignments - DibaTech</title>
+    <link rel="icon" type="image/png" href="Assets/favicon-dibatech.jpeg">
+
+    <link rel="stylesheet" href="Css/style.css">
+    <link rel="stylesheet" href="Css/Sections/dashboard.css">
+    <link rel="stylesheet" href="Css/Sections/assignments.css">
+</head>
+<body>
+
+    <div class="dashboard-container">
+       <aside class="sidebar" id="sidebar">
+            <div class="sidebar-brand">
+                <h3>DibaTech</h3>
+                <button id="sidebarToggle" class="sidebar-toggle-btn">☰</button>
+            </div>
+            <nav class="sidebar-menu">
+                <a href="dashboard.html" class="active"><span>Dashboard</span></a>
+                <a href="profile.html"><span>Profile</span></a>
+                <a href="assignments.html"><span>Assignments</span></a>
+                <a href="learning-materials.html"><span>Learning Materials</span></a>
+                <a href="announcements.html"><span>Announcements</span></a>
+                <a href="grades.html"><span>Grades</span></a>
+                <a href="pereemi.html"><span>Pereemi Space</span></a>
+                <a href="settings.html"><span>Settings</span></a>
+                <a href="#" id="logoutBtn" class="logout-link"><span>Logout</span></a>
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            
+             <button id="sidebarOpenToggle" class="sidebar-open-btn">☰ Menu</button> 
+            <header class="content-header">
+                <h2>Assignments</h2>
+                <p class="subtitle">Manage, filter, and track your ongoing coursework submissions.</p>
+            </header>
+
+            <section class="controls-bar">
+                <input type="text" id="assignmentSearch" placeholder="🔍 Search assignments by title...">
+                
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-filter="all">All Tasks</button>
+                    <button class="filter-btn" data-filter="pending">Pending</button>
+                    <button class="filter-btn" data-filter="completed">Completed</button>
+                </div>
+            </section>
+
+            <section class="assignments-list" id="assignmentsList">
+                
+                <div class="assignment-card" data-status="pending" data-title="javascript loops and logic">
+                    <div class="card-left">
+                        <span class="status-indicator pending-dot"></span>
+                        <div>
+                            <h3>JavaScript Loops and Logic</h3>
+                            <p class="course-tag">Frontend Web Development</p>
+                        </div>
+                    </div>
+                    <div class="card-right">
+                        <span class="due-date">Due: June 24, 2026</span>
+                        <span class="status-badge pending-badge">Pending</span>
+                        <button class="btn view-details-btn" data-id="1">View Details</button>
+                    </div>
+                </div>
+
+                <div class="assignment-card" data-status="pending" data-title="ui wireframe design project">
+                    <div class="card-left">
+                        <span class="status-indicator pending-dot"></span>
+                        <div>
+                            <h3>UI Wireframe Design Project</h3>
+                            <p class="course-tag">UI/UX Design Foundations</p>
+                        </div>
+                    </div>
+                    <div class="card-right">
+                        <span class="due-date">Due: June 28, 2026</span>
+                        <span class="status-badge pending-badge">Pending</span>
+                        <button class="btn view-details-btn" data-id="2">View Details</button>
+                    </div>
+                </div>
+
+                <div class="assignment-card" data-status="completed" data-title="semantic HTML layout structuring">
+                    <div class="card-left">
+                        <span class="status-indicator completed-dot"></span>
+                        <div>
+                            <h3>Semantic HTML Layout Structuring</h3>
+                            <p class="course-tag">Frontend Web Development</p>
+                        </div>
+                    </div>
+                    <div class="card-right">
+                        <span class="due-date">Completed</span>
+                        <span class="status-badge completed-badge">Completed</span>
+                        <button class="btn view-details-btn" data-id="3">View Details</button>
+                    </div>
+                </div>
+
+            </section>
+        </main>
+    </div>
+
+    <div class="modal-overlay" id="assignmentModal">
+        <div class="modal-box">
+            <div class="modal-header">
+                <h3 id="modalTitle">Assignment Details</h3>
+                <span class="close-modal-btn" id="closeModal">&times;</span>
+            </div>
+            <div class="modal-body">
+                <p><strong>Course:</strong> <span id="modalCourse">--</span></p>
+                <p><strong>Timeline Status:</strong> <span id="modalStatus">--</span></p>
+                <p><strong>Instructions:</strong></p>
+                <p id="modalInstructions" class="modal-text">Detailed instructions will update based on selection.</p>
+            </div>
+            <div class="modal-footer">
+                <button class="btn btn-outline" id="modalCloseBtn">Close Window</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/script.js" type="module"></script>
+    <script src="Js/assignments.js" type="module"></script>
+</body>
+</html>

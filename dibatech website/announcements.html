@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Announcements - DibaTech</title>
+    <link rel="icon" type="image/png" href="Assets/favicon-dibatech.jpeg">
+    <link rel="stylesheet" href="Css/style.css">
+    <link rel="stylesheet" href="Css/Sections/dashboard.css">
+    <link rel="stylesheet" href="Css/Sections/annoucements.css">
+</head>
+<body>
+
+    <div class="dashboard-container">
+        <!-- Sidebar Navigation -->
+       <aside class="sidebar" id="sidebar">
+            <div class="sidebar-brand">
+                <h3>DibaTech</h3>
+                <button id="sidebarToggle" class="sidebar-toggle-btn">☰</button>
+            </div>
+            <nav class="sidebar-menu">
+                <a href="dashboard.html" class="active"><span>Dashboard</span></a>
+                <a href="profile.html"><span>Profile</span></a>
+                <a href="assignments.html"><span>Assignments</span></a>
+                <a href="learning-materials.html"><span>Learning Materials</span></a>
+                <a href="announcements.html"><span>Announcements</span></a>
+                <a href="grades.html"><span>Grades</span></a>
+                <a href="pereemi.html"><span>Pereemi Space</span></a>
+                <a href="settings.html"><span>Settings</span></a>
+                <a href="#" id="logoutBtn" class="logout-link"><span>Logout</span></a>
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            
+             <button id="sidebarOpenToggle" class="sidebar-open-btn">☰ Menu</button> 
+            <header class="content-header">
+                <h2>School Announcements</h2>
+                <p class="subtitle">Stay updated with official notices, community events, and campus updates.</p>
+            </header>
+
+            <!-- Announcements Feed Container -->
+            <section class="announcements-feed">
+                
+                <!-- Notice 1 -->
+                <div class="announcement-box urgent">
+                    <div class="announcement-meta">
+                        <span class="badge red-badge">System Update</span>
+                        <span class="announcement-date">June 21, 2026</span>
+                    </div>
+                    <h3>Scheduled Portal Maintenance & Feature Deployment</h3>
+                    <p class="announcement-summary">The student portal will undergo optimization updates this weekend at midnight.</p>
+                    
+                    <div class="extended-content" id="content-1">
+                        <p>During this window, backend database indexing and session routing security layers will be upgraded. Expect temporary downtime lasting roughly 45 minutes. Please ensure all assignment drafts are saved locally before the upgrade process commences.</p>
+                    </div>
+                    <button class="read-more-btn" data-target="1">Read More ↓</button>
+                </div>
+
+                <!-- Notice 2 -->
+                <div class="announcement-box">
+                    <div class="announcement-meta">
+                        <span class="badge blue-badge">Community</span>
+                        <span class="announcement-date">June 20, 2026</span>
+                    </div>
+                    <h3>Pereemi Virtual Meetup & Tech Careers Hackathon</h3>
+                    <p class="announcement-summary">Join the global tech hub workspace tomorrow at 4 PM for networking loops.</p>
+                    
+                    <div class="extended-content" id="content-2">
+                        <p>We are hosting industry panels focusing on remote frontend development strategies and modern portfolio building techniques. Guest speakers include tech recruitment managers who will review layouts live. Check your inbox for the link.</p>
+                    </div>
+                    <button class="read-more-btn" data-target="2">Read More ↓</button>
+                </div>
+
+                <!-- Notice 3 -->
+                <div class="announcement-box">
+                    <div class="announcement-meta">
+                        <span class="badge green-badge">Academic</span>
+                        <span class="announcement-date">June 15, 2026</span>
+                    </div>
+                    <h3>New UI/UX Design Electives Open for Enrollment</h3>
+                    <p class="announcement-summary">The learning curriculum board has published advanced interaction design pathways.</p>
+                    
+                    <div class="extended-content" id="content-3">
+                        <p>Students can now opt into our comprehensive wireframe workflows track. Topics include motion principles, micro-interaction state models, and design systems execution. Reach out to your advisors to secure a seat.</p>
+                    </div>
+                    <button class="read-more-btn" data-target="3">Read More ↓</button>
+                </div>
+
+            </section>
+        </main>
+    </div>
+
+    <script src="js/script.js" type="module"></script>
+    <script src="Js/announcements.js" type="module"></script>
+</body>
+</html>

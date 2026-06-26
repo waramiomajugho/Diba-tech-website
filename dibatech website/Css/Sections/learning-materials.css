@@ -1,0 +1,398 @@
+/* css/materials.css */
+
+/* Controls Row Styling */
+.materials-controls {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 35px;
+    background: var(--bg-white);
+    padding: 15px 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.02);
+}
+
+#materialsSearch {
+    flex-grow: 1;
+    max-width: 420px;
+    padding: 10px 15px;
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    font-size: 0.95rem;
+}
+
+.category-filters {
+    display: flex;
+    gap: 10px;
+}
+
+.mat-filter-btn {
+    background: var(--bg-light);
+    border: 1px solid var(--border-color);
+    padding: 8px 16px;
+    border-radius: 6px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: var(--text-dark);
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.mat-filter-btn:hover, .mat-filter-btn.active {
+    background: var(--accent);
+    color: var(--bg-white);
+    border-color: var(--accent);
+}
+
+@media (max-width: 768px) {
+    .materials-controls { flex-direction: column; align-items: stretch; }
+    #materialsSearch { max-width: 100%; }
+}
+
+/* Asset Cards Grid */
+.materials-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+}
+
+.material-card {
+    background: var(--bg-white);
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.03);
+    border: 1px solid var(--border-color);
+    display: flex;
+    flex-direction: column;
+}
+
+.card-icon-banner {
+    padding: 10px 15px;
+    font-size: 0.8rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: var(--bg-white);
+}
+
+.pdf-banner { background-color: #d32f2f; } /* Soft Crimson */
+.video-banner { background-color: #1976d2; } /* Studio Blue */
+
+.card-content {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.card-content h3 {
+    margin: 0 0 8px 0;
+    color: var(--primary);
+    font-size: 1.15rem;
+    line-height: 1.4;
+}
+
+.file-meta {
+    margin: 0 0 12px 0;
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    font-weight: 500;
+}
+
+.file-desc {
+    margin: 0 0 20px 0;
+    font-size: 0.9rem;
+    color: var(--text-dark);
+    line-height: 1.5;
+    flex-grow: 1;
+}
+
+.material-card .btn {
+    width: 100%;
+}
+
+
+
+
+.sidebar-brand {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+.sidebar-toggle-btn {
+    background: none;
+    border: none;
+    color: #ffffff;
+    font-size: 1.5rem;
+    cursor: pointer;
+    padding: 5px;
+    border-radius: 4px;
+    transition: background-color 0.2s;
+}
+
+.sidebar-toggle-btn:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+/* Set up the transitions animation layout on the sidebar element */
+.sidebar {
+    transition: width 0.3s ease, padding 0.3s ease, opacity 0.2s ease;
+    overflow: hidden;
+}
+
+/*  Collapses the elements out of view */
+.dashboard-container.sidebar-collapsed .sidebar {
+    width: 0px !important;
+    padding: 30px 0px !important; /* Reduces width padding space to zero */
+    opacity: 0;
+    pointer-events: none; /* Stops mouse clicks on hidden menu elements */
+}
+
+
+
+
+/* Hidden by default while the main sidebar remains expanded */
+.sidebar-open-btn {
+    display: none;
+    background-color: var(--primary, #0f172a);
+    color: #ffffff;
+    border: none;
+    padding: 10px 16px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-bottom: 20px;
+    transition: background-color 0.2s ease;
+}
+
+.sidebar-open-btn:hover {
+    background-color: var(--accent, #2563eb);
+}
+
+/* Show this button ONLY when the layout state is collapsed */
+.dashboard-container.sidebar-collapsed .sidebar-open-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+
+/* ==========================================================
+   🔍 CONTROLS & SEARCH FILTERS
+   ========================================================== */
+.materials-controls {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+#materialsSearch {
+    width: 100%;
+    padding: 14px 20px;
+    border: 1px solid var(--border-color, #e2e8f0);
+    border-radius: 8px;
+    font-size: 1rem;
+    background-color: var(--bg-white, #ffffff);
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+#materialsSearch:focus {
+    border-color: var(--accent, #2563eb);
+}
+
+.category-filters {
+    display: flex;
+    gap: 10px;
+}
+
+.mat-filter-btn {
+    background-color: var(--bg-white, #ffffff);
+    border: 1px solid var(--border-color, #e2e8f0);
+    padding: 8px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 500;
+    color: var(--text-muted, #64748b);
+    transition: all 0.2s ease;
+}
+
+.mat-filter-btn:hover {
+    border-color: var(--accent, #2563eb);
+    color: var(--accent, #2563eb);
+}
+
+.mat-filter-btn.active {
+    background-color: var(--accent, #2563eb);
+    border-color: var(--accent, #2563eb);
+    color: #ffffff;
+}
+
+
+.materials-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+}
+
+.material-card {
+    background-color: var(--bg-white, #ffffff);
+    border-radius: 10px;
+    border: 1px solid var(--border-color, #e2e8f0);
+    overflow: hidden;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.02);
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.material-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.05);
+}
+
+/* Icon Tops Banners */
+.card-icon-banner {
+    padding: 12px 20px;
+    font-weight: 600;
+    font-size: 0.85rem;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+}
+
+.pdf-banner {
+    background-color: #fef2f2;
+    color: #ef4444;
+}
+
+.video-banner {
+    background-color: #e0f2fe;
+    color: #0369a1;
+}
+
+.card-content {
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.card-content h3 {
+    margin: 0 0 8px 0;
+    color: var(--primary, #0f172a);
+    font-size: 1.2rem;
+    line-height: 1.4;
+}
+
+.file-meta {
+    font-size: 0.85rem;
+    color: var(--text-muted, #64748b);
+    margin: 0 0 15px 0;
+    font-weight: 500;
+}
+
+.file-desc {
+    font-size: 0.95rem;
+    color: var(--text-dark, #1e293b);
+    line-height: 1.5;
+    margin: 0 0 25px 0;
+    flex-grow: 1;
+}
+
+/* Responsive Scaling Breakpoint adjustment */
+@media (max-width: 576px) {
+    .category-filters {
+        flex-direction: column;
+    }
+}
+
+
+/*  COMING SOON MODAL SCREEN CENTERING FIX */
+.custom-modal {
+    display: none; 
+    position: fixed;
+    z-index: 9999 !important; /* Forces it over sidebars and grid cards */
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(15, 23, 42, 0.65) !important; /* Dark blurred overlay backdrop */
+    backdrop-filter: blur(4px);
+    justify-content: center;
+    align-items: center;
+}
+
+/* Centered White Card Content Box */
+.custom-modal-content {
+    background-color: #ffffff !important;
+    padding: 40px 30px !important;
+    border-radius: 12px !important;
+    width: 90% !important;
+    max-width: 420px !important;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25) !important;
+    position: relative !important;
+    text-align: center !important;
+    margin: auto !important;
+    animation: modalPopUp 0.3s ease-out;
+}
+
+@keyframes modalPopUp {
+    from { transform: scale(0.9); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+}
+
+/* Top Corner 'X' Close icon */
+.custom-modal-close {
+    position: absolute !important;
+    right: 20px !important;
+    top: 15px !important;
+    font-size: 1.8rem !important;
+    color: #64748b !important;
+    cursor: pointer !important;
+    line-height: 1;
+}
+
+.custom-modal-close:hover {
+    color: #ef4444 !important;
+}
+
+.modal-body-content .modal-icon {
+    font-size: 3.5rem !important;
+    margin-bottom: 15px !important;
+}
+
+.modal-body-content h2 {
+    color: #0f172a !important;
+    margin: 0 0 10px 0 !important;
+    font-size: 1.6rem !important;
+    font-weight: 700;
+}
+
+.modal-body-content p {
+    color: #64748b !important;
+    font-size: 0.95rem !important;
+    line-height: 1.6 !important;
+    margin-bottom: 25px !important;
+}
+
+/* Close Button layout */
+.close-modal-btn {
+    width: 100% !important;
+    background-color: #2563eb !important;
+    color: white !important;
+    border: none !important;
+    padding: 12px !important;
+    border-radius: 6px !important;
+    font-weight: 600 !important;
+    cursor: pointer !important;
+    transition: background-color 0.2s;
+}
+
+.close-modal-btn:hover {
+    background-color: #1d4ed8 !important;
+}

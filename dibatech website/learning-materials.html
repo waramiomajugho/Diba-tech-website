@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learning Materials - DibaTech</title>
+    <link rel="icon" type="image/png" href="Assets/favicon-dibatech.jpeg">
+    
+    <link rel="stylesheet" href="Css/style.css">
+    <link rel="stylesheet" href="Css/Sections/dashboard.css">
+    <link rel="stylesheet" href="Css/Sections/learning-materials.css">
+
+    
+</head>
+<body>
+
+    <div class="dashboard-container">
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-brand">
+                <h3>DibaTech</h3>
+                <button id="sidebarToggle" class="sidebar-toggle-btn">☰</button>
+            </div>
+            <nav class="sidebar-menu">
+                <a href="dashboard.html"><span>Dashboard</span></a>
+                <a href="profile.html"><span>Profile</span></a>
+                <a href="assignments.html"><span>Assignments</span></a>
+                <a href="learning-materials.html" class="active"><span>Learning Materials</span></a>
+                <a href="announcements.html"><span>Announcements</span></a>
+                <a href="grades.html"><span>Grades</span></a>
+                <a href="pereemi.html"><span>Pereemi Space</span></a>
+                <a href="settings.html"><span>Settings</span></a>
+                <a href="#" id="logoutBtn" class="logout-link"><span>Logout</span></a>
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            <button id="sidebarOpenToggle" class="sidebar-open-btn">☰ Menu</button>
+            
+            <header class="content-header">
+                <h2>Learning Materials</h2>
+                <p class="subtitle">Access digital textbooks, reference sheets, and interactive lecture streams.</p>
+            </header>
+
+            <section class="materials-controls">
+                <input type="text" id="materialsSearch" placeholder="🔍 Search resources by keyword...">
+                
+                <div class="category-filters">
+                    <button class="mat-filter-btn active" data-cat="all">All Content</button>
+                    <button class="mat-filter-btn" data-cat="pdf">Documents (PDF)</button>
+                    <button class="mat-filter-btn" data-cat="video">Video Lectures</button>
+                </div>
+            </section>
+
+            <section class="materials-grid" id="materialsGrid">
+                
+                <div class="material-card" data-category="pdf" data-title="introduction to semantic HTML structural tags Guide">
+                    <div class="card-icon-banner pdf-banner">📄 PDF Document</div>
+                    <div class="card-content">
+                        <h3>Introduction to Semantic HTML Structures</h3>
+                        <p class="file-meta">Size: 4.2 MB | Format: Adobe PDF</p>
+                        <p class="file-desc">Learn how to plan out accessible application interfaces using structural elements like sections, articles, and headers.</p>
+                        <button class="btn simulate-dl-btn coming-soon-target" data-filename="Semantic_HTML_Guide.pdf">Download File</button>
+                    </div>
+                </div>
+
+                <div class="material-card" data-category="video" data-title="mastering css flexbox and grid layouts streaming video">
+                    <div class="card-icon-banner video-banner">🎬 Video Lecture</div>
+                    <div class="card-content">
+                        <h3>Mastering CSS Flexbox Layout Grids</h3>
+                        <p class="file-meta">Duration: 42 mins | Resolution: 1080p</p>
+                        <p class="file-desc">A step-by-step walkthrough detailing axis alignment, flexible sizing algorithms, and mobile fluid formatting.</p>
+                        <button class="btn btn-outline simulate-dl-btn coming-soon-target" data-filename="Flexbox_Masterclass.mp4">Stream Video</button>
+                    </div>
+                </div>
+
+                <div class="material-card" data-category="pdf" data-title="understanding local storage data state management manual">
+                    <div class="card-icon-banner pdf-banner">📄 PDF Document</div>
+                    <div class="card-content">
+                        <h3>Local Storage Data State Management</h3>
+                        <p class="file-meta">Size: 1.8 MB | Format: Adobe PDF</p>
+                        <p class="file-desc">A deep dive reference architectural breakdown detailing key-value dictionary parsing and browser application vaults.</p>
+                        <button class="btn simulate-dl-btn coming-soon-target" data-filename="LocalStorage_Handbook.pdf">Download File</button>
+                    </div>
+                </div>
+
+                <div class="material-card" data-category="video" data-title="javascript document object model event handling masterclass video">
+                    <div class="card-icon-banner video-banner">🎬 Video Lecture</div>
+                    <div class="card-content">
+                        <h3>DOM Event Handlers and Animations</h3>
+                        <p class="file-meta">Duration: 55 mins | Resolution: 1080p</p>
+                        <p class="file-desc">Discover how JavaScript tracks interface events to manipulate classes, capture data, and change runtime styles.</p>
+                        <button class="btn btn-outline simulate-dl-btn coming-soon-target" data-filename="DOM_Events_DeepDive.mp4">Stream Video</button>
+                    </div>
+                </div>
+
+            </section>
+        </main>
+    </div>
+
+    <div id="comingSoonModal" class="custom-modal">
+        <div class="custom-modal-content">
+            <span class="custom-modal-close" id="closeComingSoon">&times;</span>
+            <div class="modal-body-content">
+                <div class="modal-icon">😊🌸🌸🌸</div>
+                <h2>Coming Soon!</h2>
+                <p>We are currently working hard to bring this feature to your dashboard. Stay tuned for updates!</p>
+                <button class="btn close-modal-btn" id="closeComingSoonBtn">Close Window</button>
+            </div>
+        </div>
+    </div>
+     
+    <script src="Js/script.js" type="module"></script>
+    <script src="js/learning-material.js" type="module" ></script>
+</body>
+</html>

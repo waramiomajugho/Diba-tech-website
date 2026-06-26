@@ -1,0 +1,167 @@
+/* css/announcements.css */
+
+.announcements-feed {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    max-width: 850px;
+}
+
+.announcement-box {
+    background: var(--bg-white);
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.03);
+    border: 1px solid var(--border-color);
+    border-left: 5px solid var(--accent);
+    transition: background-color 0.3s, border-color 0.3s;
+}
+
+.announcement-box.urgent {
+    border-left-color: #d32f2f;
+}
+
+.announcement-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+.badge {
+    font-size: 0.75rem;
+    font-weight: 700;
+    padding: 4px 10px;
+    border-radius: 4px;
+    text-transform: uppercase;
+}
+.red-badge { background: #ffebee; color: #c62828; }
+.blue-badge { background: #e3f2fd; color: #1565c0; }
+.green-badge { background: #e8f5e9; color: #2e7d32; }
+
+/* Dark mode adjustments for badges when theme variables shift */
+body.dark-theme .red-badge { background: #421414; color: #ff8a8a; }
+body.dark-theme .blue-badge { background: #0a2540; color: #90caf9; }
+body.dark-theme .green-badge { background: #0d3013; color: #a5d6a7; }
+
+.announcement-date {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+}
+
+.announcement-box h3 {
+    margin: 0 0 10px 0;
+    color: var(--primary);
+    font-size: 1.3rem;
+}
+
+.announcement-summary {
+    margin: 0;
+    color: var(--text-dark);
+    font-size: 0.95rem;
+    line-height: 1.5;
+}
+
+/* --- COLLAPSIBLE TEXT TRANSITION SLOT --- */
+.extended-content {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease-out;
+}
+
+.extended-content p {
+    padding-top: 15px;
+    margin: 0;
+    border-top: 1px dashed var(--border-color);
+    color: var(--text-dark);
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+.read-more-btn {
+    background: none;
+    border: none;
+    color: var(--accent);
+    font-weight: 600;
+    font-size: 0.9rem;
+    padding: 0;
+    margin-top: 15px;
+    cursor: pointer;
+    transition: color 0.2s;
+}
+
+.read-more-btn:hover {
+    color: var(--primary);
+}
+
+
+
+.sidebar-brand {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+.sidebar-toggle-btn {
+    background: none;
+    border: none;
+    color: #ffffff;
+    font-size: 1.5rem;
+    cursor: pointer;
+    padding: 5px;
+    border-radius: 4px;
+    transition: background-color 0.2s;
+}
+
+.sidebar-toggle-btn:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+/* Set up the transitions animation layout on the sidebar element */
+.sidebar {
+    transition: width 0.3s ease, padding 0.3s ease, opacity 0.2s ease;
+    overflow: hidden;
+}
+
+/*  Collapses the elements out of view */
+.dashboard-container.sidebar-collapsed .sidebar {
+    width: 0px !important;
+    padding: 30px 0px !important; /* Reduces width padding space to zero */
+    opacity: 0;
+    pointer-events: none; /* Stops mouse clicks on hidden menu elements */
+}
+
+
+
+
+/* Hidden by default while the main sidebar remains expanded */
+.sidebar-open-btn {
+    display: none;
+    background-color: var(--primary, #0f172a);
+    color: #ffffff;
+    border: none;
+    padding: 10px 16px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-bottom: 20px;
+    transition: background-color 0.2s ease;
+}
+
+.sidebar-open-btn:hover {
+    background-color: var(--accent, #2563eb);
+}
+
+/* Show this button ONLY when the layout state is collapsed */
+.dashboard-container.sidebar-collapsed .sidebar-open-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+
+
+
+

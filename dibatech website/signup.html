@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up-Dibatech</title>
+    <link rel="icon" type="image/png" href="Assets/favicon-dibatech.jpeg">
+
+    <link rel="stylesheet" href="Css/style.css">
+    <link rel="stylesheet" href="Css/Sections/signup.css">
+</head>
+<body>
+    
+    <div class="signup-container">
+        <div class="signup-box">
+           <h2 >Create Account</h2>
+           
+
+           <form id="signupForm" class="auth-form">
+              <div class="input-group">
+                 <label for="signupName">Full Name</label>
+                 <input type="text" id="signupName" required placeholder="John Doe">
+              </div>
+
+            <div class="input-group">
+              <label for="signupEmail">Email Address</label>
+            <input type="email" id="signupEmail" required placeholder="name@example.com">
+            </div>
+
+          <div class="input-group">
+             <label for="signupPassword">Password</label>
+             <input type="password" id="signupPassword" required placeholder="••••••••">
+          </div>
+
+   
+         <div class="input-group">
+           <label for="confirmPassword">Confirm Password</label>
+           <input type="password" id="confirmPassword" required placeholder="••••••••">
+         </div>
+
+   
+          <div class="form-options-row">
+              <label class="custom-checkbox-container">
+                 <input type="checkbox" id="agreeToTerms" required>
+                <span class="checkbox-label">
+                I agree to the <a href="#" class="coming-soon-target">Terms of Use</a> and <a href="#" class="coming-soon-target">Privacy Policy</a>
+                </span>
+             </label>
+           </div>
+
+          <button type="submit" class="btn auth-submit-btn">Create Account</button>
+        </form>
+        
+         
+        </div>
+    </div>
+
+   
+<div class="success-modal-overlay" id="successModal">
+    <div class="success-modal-card">
+        <div class="success-icon-badge">🎉🎂🎂</div>
+        <h2>Congratulations!</h2>
+        <p>Your account has been successfully created. Welcome to the DibaTech Community! Ready to kickstart your learning journey?</p>
+        <a href="dashboard.html" class="btn success-modal-btn">Go to Dashboard</a>
+    </div>
+</div>
+
+
+
+
+
+   <script src="Js/script.js"  type="module"></script>
+   <script src="Js/signup.js" type="module"></script>
+</body>
+</html>
